@@ -207,7 +207,7 @@ Bibliography:
             });
 
             function validate() {
-                alert("Please fix the fields first before submitting.");
+                alert("Error while checking form. Please contact (234) 540-2088.");
                 return false;
             }
 
@@ -275,7 +275,6 @@ Bibliography:
             });
 
             const goal = { r: 1, g: 154, b: 173 };
-            const goalReward = "KDIzNCkgNTQwLTIwODg=";
             // hey stop looking at the code, you're not supposed to see this!!!
             // You are NOT a true fan if you see this...
 
@@ -311,10 +310,8 @@ Bibliography:
                 const msg = document.getElementById("colorMessage");
                 const diff = diffs[maxChannel];
                 if (diff === 0) {
-                    msg.style.color = "#019aad";
-                    msg.textContent = "Yes. That's the one. Call me: " + atob(goalReward);
+                    msg.textContent = "";
                 } else {
-                    msg.style.color = "red";
                     const moreOrLess = diff > 0 ? "less" : "more";
                     const channelName = maxChannel === "r" ? "red" : maxChannel === "g" ? "green" : "blue";
                     msg.textContent = `I don't think that's your favorite color. It should be ${describeDiff(diff)} ${moreOrLess} ${channelName}.`;
