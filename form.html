@@ -198,6 +198,7 @@ Bibliography:
                 <button type="submit" onclick="return validate()">Submit to Phillip Bishop</button>
 
                 <p id="trickMessage" style="color:red; font-weight:bold;"></p>
+                <p id="smsNotice" hidden style="color:#333; font-size:0.45em; margin-top:-0.5em;">Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.</p>
             </form>
         </div>
 
@@ -207,7 +208,9 @@ Bibliography:
             });
 
             function validate() {
-                alert("Error while checking form. Please call (234) 540-2088.\n\nMsg & data rates may apply. Reply STOP to opt out, HELP for help.");
+                document.getElementById("trickMessage").textContent =
+                    "Error while checking form. Please call (234) 540-2088.";
+                document.getElementById("smsNotice").hidden = false;
                 return false;
             }
 
